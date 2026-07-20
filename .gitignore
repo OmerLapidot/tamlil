@@ -1,0 +1,52 @@
+# --- Audio and transcripts -----------------------------------------------
+# This repo ships with NO sample audio and NO transcripts. Everything under
+# these paths is your own input/output data — never commit it.
+fixtures/
+server/data/
+frontend/public/audio/
+
+# --- Secrets and deploy config -------------------------------------------
+.env
+.env.*
+.users.deploy
+.users.deploy*
+
+# --- Dependencies --------------------------------------------------------
+node_modules/
+infra/node_modules/
+.venv/
+venv/
+
+# --- Build output --------------------------------------------------------
+dist/
+build/
+*.egg-info/
+
+# --- CDK artifacts -------------------------------------------------------
+# cdk.out holds synthesized templates with the Basic Auth credentials baked
+# into the CloudFront Function source (see infra/lib/app-stack.ts) — it must
+# never be committed. Regenerate any time with `cdk synth`.
+cdk.out/
+infra/cdk.out/
+infra/cdk-outputs.json
+
+# --- Caches and test output ----------------------------------------------
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+e2e/test-results/
+e2e/playwright-report/
+coverage/
+
+# --- Local tooling / editors ---------------------------------------------
+.claude/
+.superpowers/
+.idea/
+.vscode/
+*.swp
+
+# --- OS ------------------------------------------------------------------
+.DS_Store
+Thumbs.db

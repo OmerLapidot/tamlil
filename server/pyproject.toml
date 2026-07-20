@@ -1,0 +1,14 @@
+[project]
+name = "tamlil-server"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "fastapi>=0.115",
+  "uvicorn>=0.30",
+  "python-docx>=1.2",
+  "weasyprint>=62",
+  "boto3>=1.34",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "httpx>=0.27", "moto>=5"]
