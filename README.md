@@ -323,6 +323,11 @@ Worth knowing before you build on this:
   written while building and describe intent at the time; where they and the
   code disagree, the code is right.
 
+## Why I built this
+
+I wrote up how this was built and what it taught me:
+[English](https://hopala.io/en/blog/hebrew-legal-transcription.html) · [עברית](https://hopala.io/blog/hebrew-legal-transcription.html)
+
 ## License
 
 MIT — see [LICENSE](LICENSE). Copyright (c) 2026 Omer Lapidot.
